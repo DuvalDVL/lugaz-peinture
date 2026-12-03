@@ -1,0 +1,25 @@
+<div class="intro" id="intro" aria-hidden="true"><canvas></canvas><img src="{{ '/assets/img/logo-lugaz.webp' | relative_url }}" width="203" height="65" alt=""></div>
+<script>
+(function(){
+var d=document.documentElement,o=document.getElementById("intro");
+if(!o||!d.classList.contains("intro-on"))return;
+var c=o.querySelector("canvas"),x=c.getContext("2d"),W,H,P=[],t0=0,done=false;
+W=c.width=Math.ceil(innerWidth/2);H=c.height=Math.ceil(innerHeight/2);
+var s=document.createElement("canvas");s.width=s.height=64;
+var g=s.getContext("2d"),r=g.createRadialGradient(32,32,0,32,32,32);
+r.addColorStop(0,"rgba(238,245,248,1)");r.addColorStop(.5,"rgba(216,229,235,.55)");r.addColorStop(1,"rgba(200,218,226,0)");
+g.fillStyle=r;g.fillRect(0,0,64,64);
+for(var i=0;i<460;i++)P.push({a:Math.random()*6.283,v:.15+Math.random()*.85,r:Math.random(),d:Math.random()*.3,k:Math.random()});
+function end(){if(done)return;done=true;o.classList.add("out");try{sessionStorage.setItem("intro","1")}catch(e){}
+setTimeout(function(){o.remove();d.classList.remove("intro-on")},800)}
+function f(n){if(done)return;if(!t0)t0=n;var t=(n-t0)/1e3,R=Math.hypot(W,H)*.62,r2=1;x.clearRect(0,0,W,H);
+for(var i=0;i<P.length;i++){var p=P[i],q=Math.max(0,Math.min(1,(t-p.d)/1.6));q=1-Math.pow(1-q,3);
+var m=q*R*p.v*(.6+p.k*.5),sz=(12+p.r*r2*70)*(.4+q);
+x.globalAlpha=Math.min(1,q*3)*(.9-.4*p.k);
+x.drawImage(s,W/2+Math.cos(p.a)*m-sz/2,H/2+Math.sin(p.a)*m*.8-sz/2,sz,sz)}
+x.globalAlpha=1;if(t<2.9)requestAnimationFrame(f);else end()}
+o.addEventListener("click",end);
+addEventListener("keydown",function(e){if(e.key==="Escape")end()});
+if(document.readyState==="complete")requestAnimationFrame(f);else addEventListener("load",function(){requestAnimationFrame(f)});
+})();
+</script>

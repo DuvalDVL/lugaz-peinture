@@ -16,7 +16,7 @@ faq:
   - q: "Peut-on repeindre sans enlever l'ancienne peinture ?"
     a: "Oui dans la plupart des cas, après contrôle de l'adhérence, ponçage et sous-couche adaptée. Une ancienne peinture qui s'écaille doit en revanche être décapée."
 related:
-  - /nos-services/platrerie-placo.html
+  - /nos-services/platrerie-placoplatre.html
   - /nos-services/revetements-muraux.html
   - /nos-services/pose-de-sol.html
 ---

@@ -21,11 +21,11 @@ faq:
   <div class="wrap split">
     <h2>Les étapes</h2>
     <dl class="defs">
-      <div><dt>Écoute</dt><dd>Nous échangeons sur votre projet, vos contraintes, votre budget et vos délais, au téléphone ou sur place.</dd></div>
-      <div><dt>Conseil</dt><dd>Nous vous orientons vers les matériaux et les finitions adaptés à votre support et à votre usage.</dd></div>
-      <div><dt>Devis</dt><dd>Gratuit, détaillé, remis en général en moins d'une semaine.</dd></div>
-      <div><dt>Chantier</dt><dd>Protection des lieux, préparation rigoureuse, équipe expérimentée, nettoyage quotidien.</dd></div>
-      <div><dt>Réception</dt><dd>Revue des travaux avec vous et reprise de chaque détail si nécessaire.</dd></div>
+      <div><dt><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Écoute</dt><dd>Nous échangeons sur votre projet, vos contraintes, votre budget et vos délais, au téléphone ou sur place.</dd></div>
+      <div><dt><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg>Conseil</dt><dd>Nous vous orientons vers les matériaux et les finitions adaptés à votre support et à votre usage.</dd></div>
+      <div><dt><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg>Devis</dt><dd>Gratuit, détaillé, remis en général en moins d'une semaine.</dd></div>
+      <div><dt><svg class="ic" aria-hidden="true"><use href="#i-roller"/></svg>Chantier</dt><dd>Protection des lieux, préparation rigoureuse, équipe expérimentée, nettoyage quotidien.</dd></div>
+      <div><dt><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Réception</dt><dd>Revue des travaux avec vous et reprise de chaque détail si nécessaire.</dd></div>
     </dl>
   </div>
 </section>

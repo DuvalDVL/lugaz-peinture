@@ -16,7 +16,7 @@ faq:
   - q: "Combien de temps faut-il compter pour une pose ?"
     a: "Pour une pièce de vie, une à trois journées selon le revêtement et la préparation. Le délai est précisé dans le devis."
 related:
-  - /nos-services/platrerie-placo.html
+  - /nos-services/platrerie-placoplatre.html
   - /nos-services/peinture-interieure.html
   - /nos-services/protection-de-chantier.html
 ---

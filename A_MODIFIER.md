@@ -1,22 +1,21 @@
-# Informations à vérifier ou remplacer avant la mise en ligne
+# À compléter avant la mise en ligne
 
-Ces éléments ont été inventés ou supposés pour la version de démonstration.
+## Réglages (fichier `_data/site.yml`)
+- `formspree` : identifiant du formulaire (formspree.io/f/XXXXXXXX). Sans lui, le formulaire ne part pas. Valider l'e-mail de confirmation à la première demande.
+- `ga4` : identifiant de la nouvelle propriété Google Analytics (G-XXXXXXXXXX). La mesure ne démarre qu'après consentement.
+- `google_reviews_url` : remplacer la recherche Google par le lien direct de la fiche.
+- Informations d'entreprise reprises des documents fournis : SARL, capital 2 000 €, SIRET 954 023 925 00017, RCS Thonon-les-Bains, TVA FR69954023925, gérants Maxime et Denis Lugaz, certificat Qualibat E-E211558 (valable jusqu'au 22 septembre 2027), assureur BPCE IARD. Mettre à jour le certificat à chaque renouvellement.
 
-## Identité et légal
-- `_data/site.yml` : raison sociale exacte, adresse, horaires, 2e numéro de téléphone.
-- `mentions-legales.md` : SIRET, forme juridique, responsable de publication.
-- Assurance décennale et garanties : à préciser (FAQ, pages pro).
+## À faire valider par Maxime
+- Historique : fondée en 1995 par Denis Lugaz, Maxime en 2017, reprise en association en 2023 (la SARL date de 2023).
+- Garanties, produits (Isocool, Fassafix) et autres éléments de preuve encore rédigés par défaut.
+- Liste des stations de prestige (`prestige` dans `site.yml`) : Megève, Chamonix, Courchevel, Méribel, Val d'Isère, Saint-Tropez.
+- Chiffres annuels (`_data/stats.yml`) : « 99 % de clients satisfaits » doit pouvoir être justifié.
+- Logo : fournir un fichier SVG ou PNG haute définition pour remplacer `assets/img/logo-lugaz.webp` (basse résolution) et le badge Qualibat officiel pour `assets/img/badge-qualibat.webp`.
 
-## Preuves et chiffres
-- « Qualibat RGE » (accueil, qui sommes-nous, ITE) : vérifier la qualification, le numéro et les domaines couverts.
-- Note Google 5,0 / 8 avis (`google_rating`, `google_reviews_count`) et lien des avis (`google_reviews_url`).
-- Fondation 1995, arrivée de Maxime 2017, reprise en association 2023, « plus de dix collaborateurs en saison ».
-- Délais annoncés : devis sous une semaine, réponse sous 48 h, début des travaux à 2 mois, paiement échelonné.
-- Peinture de toiture thermique, panneaux Alucobond / Slate Lite / Orsol, tadelakt, béton ciré : confirmer que ces prestations sont bien proposées.
-- Épaisseurs d'isolant, fréquences d'entretien : valeurs indicatives.
+## Photos à déposer dans `assets/img/originals/`
+accueil-hero (plein écran, 16/9), accueil-equipe-chantier, og-accueil, equipe-lugaz-chantier, realisation-interieur-1, realisation-facade-1, realisation-isolation-exterieure-1, realisation-chalet-1, realisation-sol-1, realisation-placoplatre-1, interieur-salon-peint, revetement-mural-papier-peint, enduit-decoratif-beton-cire, platrerie-placoplatre-cloison, pose-de-sol-parquet, ravalement-facade-chantier, isolation-thermique-facade, panneaux-facade-parement, degrisage-chalet-bois, aerogommage-decapage, peinture-toiture-thermique, entretien-batiments-pro, protection-de-chantier-sols, projet-exception-decor.
+Les fonds de sections (poudre claire et sombre) sont générés et libres de droits, à remplacer par vos propres visuels si souhaité.
 
-## Techniques
-- `formspree` : créer un formulaire sur formspree.io et coller l'identifiant.
-- `ga4` : créer la propriété GA4 et coller l'identifiant G-XXXXXXXXXX (le bandeau cookies s'active tout seul).
-- `url` dans `_config.yml` et `indexable: true` le jour de la mise en ligne.
-- Photos : déposer les originaux dans `assets/img/originals/` (voir README).
+## Mise en ligne
+`indexable: false` et `url` de préproduction dans `_config.yml` : passer à `true` et à `https://lugaz-peinture.fr` le jour de la bascule, puis créer le CNAME et les enregistrements DNS.

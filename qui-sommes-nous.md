@@ -26,7 +26,7 @@ permalink: /qui-sommes-nous.html
         <div><dt>Interlocuteur unique</dt><dd>La même personne, du premier rendez-vous à la livraison.</dd></div>
       </dl>
       <h2>Qualifications</h2>
-      <p>Lugaz &amp; Fils est qualifiée Qualibat RGE : les travaux d'isolation par l'extérieur éligibles ouvrent droit aux aides à la rénovation énergétique.</p>
+      <p>Lugaz &amp; Fils est qualifiée Qualibat RGE : les travaux d'isolation par l'extérieur éligibles ouvrent droit aux aides à la rénovation énergétique. Certificat Qualibat {{ site.data.site.qualibat_number }}, valable jusqu'au {{ site.data.site.qualibat_until }}.</p>
     </div>
     <aside class="aside"><div class="pic" style="--ar:4/5">{% include img.html name="equipe-lugaz-chantier" alt="L'équipe Lugaz & Fils devant un chantier en Haute-Savoie" ratio="4/5" %}</div></aside>
   </div>

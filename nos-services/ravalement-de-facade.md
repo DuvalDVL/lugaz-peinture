@@ -16,7 +16,7 @@ faq:
   - q: "Une déclaration en mairie est-elle nécessaire ?"
     a: "Souvent oui, notamment si la couleur ou l'aspect de la façade change. Nous pouvons vous conseiller sur la démarche auprès de votre mairie."
 related:
-  - /nos-services/ite-isolation-thermique-exterieure.html
+  - /nos-services/isolation-thermique-exterieure.html
   - /nos-services/degrisage-de-facades.html
   - /nos-services/panneaux-facade-parements.html
 ---
@@ -45,4 +45,4 @@ En Haute-Savoie, les façades subissent gel, neige, pluie et fortes variations d
 
 ## Allier ravalement et isolation
 
-Un échafaudage et une façade ouverte : c'est le bon moment pour envisager l'[isolation par l'extérieur]({{ '/nos-services/ite-isolation-thermique-exterieure.html' | relative_url }}).
+Un échafaudage et une façade ouverte : c'est le bon moment pour envisager l'[isolation par l'extérieur]({{ '/nos-services/isolation-thermique-exterieure.html' | relative_url }}).

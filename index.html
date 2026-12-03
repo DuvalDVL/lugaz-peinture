@@ -2,16 +2,41 @@
 layout: default
 title: "Accueil"
 meta_title: "Peintre en bâtiment à Annecy et Cruseilles | Lugaz & Fils"
-description: "Lugaz & Fils, entreprise de peinture en Haute-Savoie depuis 1995 : peinture intérieure, ravalement de façade, ITE, plâtrerie, sols. Devis gratuit à Annecy, Cruseilles, Genevois et canton de Genève."
+description: "Lugaz & Fils, entreprise de peinture en Haute-Savoie depuis 1995 : peinture intérieure, ravalement de façade, isolation par l'extérieur, plâtrerie, sols. Devis gratuit à Annecy, Cruseilles, Genevois et canton de Genève."
+intro: true
 ---
-<section class="hero">
-  <div class="hero-t">
+<section class="herof">
+  <div class="herof-bg">{% include img.html name="accueil-hero" alt="Peintre en bâtiment Lugaz & Fils au travail sur un chantier en Haute-Savoie" ratio="16/9" eager=true sizes="100vw" %}</div>
+  <div class="herof-t">
+    <p class="eyebrow">Copponex · Annecy · Genevois · Savoie</p>
     <h1>Peinture, façades et plâtrerie en Haute-Savoie</h1>
     <p class="lead">Lugaz &amp; Fils réalise les travaux de peinture, de ravalement et de plâtrerie des particuliers, des copropriétés et des entreprises, d'Annecy au canton de Genève, depuis Copponex.</p>
-    <div class="btns"><a class="btn btn-p" href="{{ '/nous-contacter.html' | relative_url }}">Demander un devis gratuit</a><a class="btn btn-g" href="tel:{{ site.data.site.phone_e164 }}">{{ site.data.site.phone }}</a></div>
-    <p class="hero-facts"><span>Depuis {{ site.data.site.founded }}</span><span>Qualibat RGE</span><span>Google {{ site.data.site.google_rating }}/5, {{ site.data.site.google_reviews_count }} avis</span></p>
   </div>
-  <div class="pic">{% include img.html name="accueil-hero" alt="Peintre en bâtiment Lugaz & Fils au travail sur un chantier en Haute-Savoie" ratio="4/3" eager=true sizes="(min-width:980px) 45vw, 100vw" %}</div>
+</section>
+
+<div class="ctastrip">
+  <div class="wrap">
+    <div class="in">
+      <p><strong>Un projet de peinture ou de façade ?</strong>Devis gratuit et détaillé, remis en général sous une semaine.</p>
+      <div class="btns"><a class="btn btn-p" href="{{ '/nous-contacter.html' | relative_url }}">Demander un devis gratuit</a><a class="btn btn-g" href="tel:{{ site.data.site.phone_e164 }}">{{ site.data.site.phone }}</a></div>
+      <div class="proof">
+        <span><img src="{{ '/assets/img/badge-qualibat.webp' | relative_url }}" width="48" height="65" alt="" loading="lazy">Qualifié Qualibat RGE</span>
+        <span><span class="st" style="color:#e0a800;letter-spacing:2px" aria-hidden="true">★★★★★</span>{{ site.data.site.google_rating }}/5 sur Google, {{ site.data.site.google_reviews_count }} avis</span>
+        <span>Entreprise familiale depuis {{ site.data.site.founded }}</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="sec stats">
+  <div class="wrap">
+    <h2>Quelques chiffres annuels</h2>
+    <div class="grid">
+      {%- for s in site.data.stats %}
+      <div class="it"><svg class="ic" aria-hidden="true"><use href="#i-{{ s.icon }}"/></svg><div class="v">{{ s.value }}</div><div class="l">{{ s.label }}</div></div>
+      {%- endfor %}
+    </div>
+  </div>
 </section>
 
 <section class="sec">
@@ -29,6 +54,18 @@ description: "Lugaz & Fils, entreprise de peinture en Haute-Savoie depuis 1995 :
   </div>
 </section>
 
+<section class="sec exc">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Projets d'exception</p>
+      <h2>Dorure, fresques, parquets rares : le sur-mesure des demeures de prestige</h2>
+      <p>Pour les projets où le droit à l'erreur n'existe pas, nous travaillons en coordination avec les architectes et les prescripteurs, à Annecy, dans le Genevois, dans les stations de prestige et sur la Côte d'Azur, à Saint-Tropez.</p>
+      <div class="btns"><a class="btn btn-p" href="{{ '/nos-services/projets-dexception.html' | relative_url }}">Découvrir nos projets d'exception</a></div>
+    </div>
+    <ul aria-label="Lieux d'intervention pour les projets d'exception"><li>Annecy</li><li>Genevois</li>{% for p in site.data.site.prestige %}<li>{{ p }}</li>{% endfor %}</ul>
+  </div>
+</section>
+
 <section class="sec alt">
   <div class="wrap split">
     <h2>Un chantier, de la visite à la réception</h2>
@@ -41,13 +78,27 @@ description: "Lugaz & Fils, entreprise de peinture en Haute-Savoie depuis 1995 :
   </div>
 </section>
 
+<section class="sec rev" aria-labelledby="rev-t">
+  <div class="wrap">
+    <div class="rev-h">
+      <h2 id="rev-t">Ils nous ont fait confiance</h2>
+      <p class="rev-score"><span class="st" aria-hidden="true">★★★★★</span>{{ site.data.site.google_rating }}/5 · {{ site.data.site.google_reviews_count }} avis Google <a class="btn btn-g" href="{{ site.data.site.google_reviews_url }}" rel="noopener" target="_blank" style="margin-left:10px;padding:12px 18px;font-size:.82rem">Voir les avis</a></p>
+    </div>
+    <div class="rev-row" tabindex="0" aria-label="Avis clients Google">
+      {%- for r in site.data.reviews %}
+      <figure><span class="st" aria-hidden="true">★★★★★</span><blockquote>{{ r.text }}</blockquote><figcaption>{{ r.name }}<span>Avis Google</span></figcaption></figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
 <section class="sec">
   <div class="wrap split">
     <div class="pic" style="--ar:4/5">{% include img.html name="accueil-equipe-chantier" alt="Équipe Lugaz & Fils sur un chantier de peinture" ratio="4/5" %}</div>
     <div>
       <h2>Une entreprise familiale, des équipes structurées</h2>
       <p>Fondée en {{ site.data.site.founded }} par Denis Lugaz, rejointe par Maxime en 2017 et reprise en association en 2023, l'entreprise réunit plus de dix collaborateurs en saison. Elle intervient chez les particuliers comme chez les professionnels, du rafraîchissement d'un appartement au ravalement complet d'un immeuble.</p>
-      <p>Qualifiée Qualibat RGE, elle réalise les travaux d'isolation par l'extérieur éligibles aux aides à la rénovation énergétique. Zone d'intervention : {{ site.data.site.areas | join: ", " }}.</p>
+      <p>Qualifiée Qualibat RGE, elle réalise les travaux d'isolation par l'extérieur éligibles aux aides à la rénovation énergétique. Zone d'intervention : {{ site.data.site.areas | join: ", " }}, ainsi que les stations de prestige ({{ site.data.site.prestige | join: ", " }}) pour les projets d'exception.</p>
       <div class="facts">
         <p><span class="kicker">Lugaz &amp; Fils en bref :</span> entreprise de peinture en bâtiment fondée en {{ site.data.site.founded }}, basée au {{ site.data.site.street }}, {{ site.data.site.zip }} {{ site.data.site.city }} ({{ site.data.site.region }}). Peinture intérieure et extérieure, plâtrerie, revêtements de sol et muraux, ravalement et isolation de façades. Ouvert du lundi au samedi, de 7 h 30 à 18 h 00. Devis gratuit.</p>
       </div>
@@ -60,3 +111,4 @@ description: "Lugaz & Fils, entreprise de peinture en Haute-Savoie depuis 1995 :
 {% include faq.html items=home_faq title="Questions fréquentes" %}
 
 {% include cta-band.html title="Un projet de peinture ou de façade ?" %}
+{% include intro.html %}

@@ -2,7 +2,7 @@
 layout: default
 title: "Nos prestations"
 meta_title: "Prestations de peinture, façade et plâtrerie en Haute-Savoie | Lugaz & Fils"
-description: "Toutes les prestations de Lugaz & Fils : peinture intérieure, plâtrerie, sols, ravalement de façade, ITE, bois extérieur, entretien pour professionnels."
+description: "Toutes les prestations de Lugaz & Fils : peinture intérieure, plâtrerie, sols, ravalement de façade, isolation par l'extérieur, bois extérieur, entretien pour professionnels."
 permalink: /nos-services.html
 ---
 <section class="hero light plain">

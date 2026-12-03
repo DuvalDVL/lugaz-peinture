@@ -16,7 +16,7 @@ faq:
   - q: "Faut-il une autorisation d'urbanisme ?"
     a: "Changer l'aspect extérieur d'un bâtiment nécessite en général une déclaration préalable en mairie."
 related:
-  - /nos-services/ite-isolation-thermique-exterieure.html
+  - /nos-services/isolation-thermique-exterieure.html
   - /nos-services/ravalement-de-facade.html
   - /nos-services/degrisage-de-facades.html
 ---

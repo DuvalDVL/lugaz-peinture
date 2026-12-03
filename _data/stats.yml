@@ -1,0 +1,19 @@
+# Chiffres annuels (page d'accueil). icon = identifiant dans _includes/icons.html
+- icon: roller
+  value: "8 000 m²"
+  label: "de peinture par an"
+- icon: floor
+  value: "2 500 m²"
+  label: "de pose de sol par an"
+- icon: facade
+  value: "10 000 m²"
+  label: "de façade par an"
+- icon: team
+  value: "Plus de 10"
+  label: "collaborateurs en haute saison"
+- icon: smile
+  value: "99 %"
+  label: "de clients satisfaits"
+- icon: pin
+  value: "Local"
+  label: "Produits et fournisseurs locaux ou français"

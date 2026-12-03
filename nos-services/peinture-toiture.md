@@ -17,7 +17,7 @@ faq:
     a: "Un changement de teinte de toiture est en général soumis à déclaration en mairie."
 related:
   - /nos-services/ravalement-de-facade.html
-  - /nos-services/ite-isolation-thermique-exterieure.html
+  - /nos-services/isolation-thermique-exterieure.html
   - /nos-services/entretien-batiments-professionnels.html
 ---
 

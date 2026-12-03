@@ -1,11 +1,20 @@
 # Informations de l'entreprise : modifiées ici, elles se mettent à jour partout.
 name: "Lugaz & Fils"
-legal_name: "Lugaz & Fils"          # À MODIFIER : raison sociale exacte (voir A_MODIFIER.md)
+legal_name: "Lugaz & Fils"
+legal_form: "SARL"
+capital: "2 000 €"
+siret: "954 023 925 00017"
+siren: "954 023 925"
+vat: "FR69954023925"
+rcs: "Thonon-les-Bains"
+managers: "Maxime Lugaz et Denis Lugaz"
+publisher: "Maxime Lugaz"
+qualibat_number: "E-E211558"
+qualibat_until: "22 septembre 2027"
+insurer: "BPCE IARD"
 founded: 1995
-phone: "06 03 03 05 36"             # numéro principal (bouton d'appel mobile)
-phone_e164: "+33603030536"
-phone2: "06 95 00 74 71"
-phone2_e164: "+33695007471"
+phone: "06 95 00 74 71"
+phone_e164: "+33695007471"
 email: "lugazetfils@gmail.com"
 street: "2785 route de Cruseilles"
 zip: "74350"
@@ -19,17 +28,23 @@ formspree: ""                        # À REMPLIR
 
 # Mesure d'audience (activée seulement après consentement, voir A_MODIFIER.md)
 ga4: ""
-google_reviews_url: ""               # lien « Voir nos avis Google » : à remplir
+google_reviews_url: "https://www.google.com/search?q=Lugaz+et+Fils+Copponex+avis"
 google_rating: "5,0"
-google_reviews_count: 8
+google_reviews_count: 9
 
-# Zones d'intervention (affichées dans le pied de page et les pages)
+# Zones d'intervention (pied de page, pages, données structurées)
 areas:
   - Annecy
   - Cruseilles
-  - Annemasse
   - Saint-Julien-en-Genevois
   - Genevois français
   - Pays de Gex
   - Savoie
   - Canton de Genève (Suisse)
+prestige:
+  - Megève
+  - Chamonix
+  - Courchevel
+  - Méribel
+  - Val d'Isère
+  - Saint-Tropez

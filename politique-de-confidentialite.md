@@ -20,5 +20,5 @@ noindex: true
 <h2>Mesure d'audience</h2>
 <p>Avec votre accord, nous utilisons Google Analytics pour mesurer la fréquentation du site. Sans votre accord, aucun cookie de mesure n'est déposé. Vous pouvez modifier votre choix à tout moment via le lien « Gérer les cookies » en bas de page.</p>
 <h2>Vos droits</h2>
-<p>Conformément au RGPD et, pour les visiteurs suisses, à la nLPD, vous disposez d'un droit d'accès, de rectification, d'effacement et d'opposition. Pour l'exercer, écrivez à {{ site.data.site.email }}.</p>
+<p>Conformément au règlement général sur la protection des données et, pour les visiteurs suisses, à la nouvelle loi fédérale sur la protection des données, vous disposez d'un droit d'accès, de rectification, d'effacement et d'opposition. Pour l'exercer, écrivez à {{ site.data.site.email }}.</p>
 </div></section>

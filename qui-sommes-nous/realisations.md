@@ -2,7 +2,7 @@
 layout: default
 title: "Nos réalisations"
 meta_title: "Réalisations de peinture et façades en Haute-Savoie | Lugaz & Fils"
-description: "Photos de chantiers réalisés par Lugaz & Fils : peinture intérieure, ravalement de façade, ITE, bois extérieur, sols en Haute-Savoie."
+description: "Photos de chantiers réalisés par Lugaz & Fils : peinture intérieure, ravalement de façade, isolation par l'extérieur, bois extérieur, sols en Haute-Savoie."
 permalink: /qui-sommes-nous/realisations.html
 ---
 <section class="hero light plain">

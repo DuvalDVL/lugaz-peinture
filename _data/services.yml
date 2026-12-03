@@ -16,8 +16,8 @@
   family: interieur
   short: "Enduits minéraux et décoratifs, respirants et durables, pour les pièces de vie et les salles d'eau."
 
-- url: /nos-services/platrerie-placo.html
-  name: Plâtrerie et placo
+- url: /nos-services/platrerie-placoplatre.html
+  name: Plâtrerie et placoplâtre
   family: interieur
   short: "Cloisons, doublages, plafonds et enduits : des supports parfaits avant la peinture."
 
@@ -31,10 +31,10 @@
   family: exterieur
   short: "Nettoyage, réparations, crépis et protection hydrofuge pour une façade saine et durable."
 
-- url: /nos-services/ite-isolation-thermique-exterieure.html
-  name: Isolation par l'extérieur (ITE)
+- url: /nos-services/isolation-thermique-exterieure.html
+  name: Isolation thermique par l'extérieur
   family: exterieur
-  short: "Plus de confort été comme hiver et des factures allégées, avec PSE, laine de roche ou fibre de bois."
+  short: "Plus de confort été comme hiver et des factures allégées, avec polystyrène expansé, laine de roche ou fibre de bois."
 
 - url: /nos-services/panneaux-facade-parements.html
   name: Panneaux et parements de façade

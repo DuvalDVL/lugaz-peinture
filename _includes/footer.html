@@ -1,8 +1,8 @@
 <footer class="ftr">
   <div class="wrap">
     <div>
-      <img src="{{ '/assets/img/logo-lugaz.webp' | relative_url }}" width="150" height="33" alt="Lugaz &amp; Fils" loading="lazy">
-      <p style="margin-top:14px">Artisan peintre en bâtiment depuis {{ site.data.site.founded }}. Peinture, façades, plâtrerie et revêtements en Haute-Savoie, en Savoie et dans le canton de Genève.</p>
+      <img src="{{ '/assets/img/logo-lugaz.webp' | relative_url }}" width="203" height="65" alt="Lugaz &amp; Fils" loading="lazy" style="width:190px">
+      <p style="margin-top:14px">Artisan peintre en bâtiment depuis {{ site.data.site.founded }}. Peinture, façades, plâtrerie et revêtements en Haute-Savoie, en Savoie et dans le canton de Genève. Qualibat RGE, certificat {{ site.data.site.qualibat_number }}, valable jusqu'au {{ site.data.site.qualibat_until }}.</p>
       <p><a href="{{ site.data.site.instagram }}" rel="noopener" target="_blank">Instagram @lugazetfils</a></p>
     </div>
     <div>
@@ -10,7 +10,6 @@
       <ul>
         <li>{{ site.data.site.street }}<br>{{ site.data.site.zip }} {{ site.data.site.city }}</li>
         <li><a href="tel:{{ site.data.site.phone_e164 }}">{{ site.data.site.phone }}</a></li>
-        <li><a href="tel:{{ site.data.site.phone2_e164 }}">{{ site.data.site.phone2 }}</a></li>
         <li><a href="mailto:{{ site.data.site.email }}">{{ site.data.site.email }}</a></li>
         <li>{{ site.data.site.hours_label }}</li>
       </ul>
@@ -26,10 +25,11 @@
       <h3>Zone d'intervention</h3>
       <ul>
         {%- for a in site.data.site.areas %}<li>{{ a }}</li>{% endfor %}
+        <li><strong>Projets d'exception :</strong> {{ site.data.site.prestige | join: ", " }}</li>
       </ul>
     </div>
     <div class="legal" style="grid-column:1/-1">
-      <span>© {{ 'now' | date: '%Y' }} {{ site.data.site.name }}</span>
+      <span>© {{ 'now' | date: '%Y' }} {{ site.data.site.name }} · {{ site.data.site.legal_form }} au capital de {{ site.data.site.capital }} · SIRET {{ site.data.site.siret }}</span>
       <span><a href="{{ '/mentions-legales.html' | relative_url }}">Mentions légales</a> · <a href="{{ '/politique-de-confidentialite.html' | relative_url }}">Confidentialité</a> · <a href="{{ '/le-blog.html' | relative_url }}">Blog</a> · <button type="button" id="cookie-manage" style="background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">Gérer les cookies</button></span>
     </div>
   </div>
